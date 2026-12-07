@@ -1,0 +1,18 @@
+{
+  "name": "pehnava",
+  "version": "1.0.0",
+  "description": "Responsive Pehnava by Bhumi storefront demo",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "type": "module",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "vite": "^8.4.1"
+  },
+  "private": true
+}
